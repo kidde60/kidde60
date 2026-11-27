@@ -2,7 +2,7 @@
 ![giphy](https://user-images.githubusercontent.com/50941074/145535504-e7865f42-1c16-4fe5-a154-ce108bab0514.gif)
 
 ### Hi there, I’m George William Kidde 👋
-- 💻 I’m currently diving into full-stack web development and expanding my skills every day.  
+- 💻 I’m currently diving into full-stack web development and expanding my skills everyday.  
 - 👀 I’m passionate about building software applications and websites that solve real-world problems.  
 - 🌱 I'm always learning new tools and technologies to sharpen my development skills.  
 - 💞️ I’m open to collaborating on web and mobile app projects.  
